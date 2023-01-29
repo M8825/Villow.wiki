@@ -6,7 +6,7 @@ Villow, a Zillow clone, is a real estate website that provides information on ho
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users can't use certain features without logging in (creating listings and saving)
-### 3. Listing (02/05 - 2 days)
+### 3. Listing (02/05 - 3.5 days)
 + Logged-in users can post
 + Users can view a list of posts
 + Logged-in users can edit existing posts
@@ -15,10 +15,10 @@ Villow, a Zillow clone, is a real estate website that provides information on ho
 + User can view saved listings.
 ### 5. Map - Google Maps (02/9 - 2 days)
 + Implement google maps with maps API
-### 6. Search Listings (02/11 - 2 days)
+### 6. Search Listings (02/11 - 3.5 days)
 + Users can search based on address or zip code.
 + Option to filter search based on price range, rent/sale, home type, number of Beds & baths
 ### 7. Production README (02/13 - 0.5 days)
-### 8. Bonus: Ask a question (02/15 - 1 day)
+### 8. Bonus: Ask a question (02/15 - 2 day)
 + Logged-in users can ask questions about a listing
 + Logged-in users can answer questions about a listing
