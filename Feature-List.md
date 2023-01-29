@@ -6,6 +6,8 @@ Villow, a Zillow clone, is a real estate website that provides information on ho
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users can't use certain features without logging in (creating listings and saving)
++ Include a Splash Page, allowing users to Sign-Up or Sign-in. 
+  + On unsuccessful  Sign-Up or Sign-in, errors will be rendered.
 ### 3. Listing (02/05 - 3.5 days)
 + Logged-in users can post
 + Users can view a list of posts
