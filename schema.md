@@ -23,7 +23,7 @@
 | Column Name       | Data Type | Details                        |
 | ----------------- | --------- | ------------------------------ |
 | `id`              | bigint    | not null, primary key          |
-| `price`           | integer   | not null                       |
+| `price`           | float   | not null                       |
 | `bedrooms`        | integer   | not null                       |
 | `bathrooms`       | integer   | not null                       |
 | `sqft`            | integer   | not null                       |
@@ -33,7 +33,7 @@
 | `condo`           | boolean   | not null                       |
 | `air_cond`        | string    | not null                       |
 | `parking`         | string    | not null                       |
-| `monthly HOA fee` | integer   | not null                       |
+| `monthly_hoa_fee` | float   | not null                       |
 | `price/sqft`      | integer   | not null                       |
 | `overview`        | string    | not null                       |
 | `views`           | integer   | not null                       |
