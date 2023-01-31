@@ -1,7 +1,9 @@
 ```javascript
 {
   entities: {
+
         users: {
+
             1: {
                 id: 1,
                 username: "user1",
@@ -9,6 +11,7 @@
                 password_digest: "hashed_password1",
                 session_token: "session_token1",
             },
+
             2: {
                 id: 2,
                 username: "user2",
@@ -17,7 +20,9 @@
                 session_token: "session_token2",
             }
         },
+
         listings: {
+
             1: {
                 id: 1,
                 price: 100000,
@@ -36,6 +41,7 @@
                 views: 20,
                 owner_id: 1,
             },
+
             2: {
                 id: 2,
                 price: 200000,
@@ -54,6 +60,7 @@
                 views: 15,
                 owner_id: 2,
             },
+
             3: {
                 id: 3,
                 price: 300000,
@@ -73,22 +80,27 @@
                 owner_id: 1,
             }
         },
+
         favorites: {
+
             1: {
                 id: 1,
                 owner_id: 1,
                 listing_id: 1,
             },
+
             2: {
                 id: 2,
                 owner_id: 1,
                 listing_id: 2,
             },
+
             3: {
                 id: 3,
                 owner_id: 1,
                 listing_id: 2,
             },
+
             4: {
                 id: 4,
                 owner_id: 1,
@@ -96,14 +108,17 @@
             }
         }
     },
+
     ui: {
         loading: true/false,
         modal: true/false
     },
+
     errors: {
         login: ["Incorrect username/password combination"],
         listingForm: ["Description can't be blank"],
     },
+
     session: {
         currentUserId: 213,
         session_token: "BCrypt_session_token"
