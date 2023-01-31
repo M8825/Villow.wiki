@@ -2,8 +2,8 @@
 
 ## `users`
 
-| Column Name      | Data Type | Details                   |
-| ---------------- | --------- | ------------------------- |
+| Column Name       | Data Type | Details                   |
+| ----------------- | --------- | ------------------------- |
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
@@ -20,8 +20,8 @@
 
 ## `listings`
 
-| Column Name      | Data Type | Details                        |
-| ---------------- | --------- | ------------------------------ |
+| Column Name       | Data Type | Details                        |
+| ----------------- | --------- | ------------------------------ |
 | `id`              | bigint    | not null, primary key          |
 | `price`           | bigint    | not null                       |
 | `bedrooms`        | bigint    | not null                       |
@@ -47,16 +47,16 @@
 
 ## `favorites`
 
-| Column Name   | Data Type | Details                        |
-| ------------- | --------- | ------------------------------ |
-| `id`            | bigint    | not null, primary key          |
-| `owner_id`      | string    | not null, indexed, foreign key |
-| `listing_id`    | string    | not null, indexed, foreign key |
-| `created_at`    | datetime  | not null                       |
-| `updated_at`    | datetime  | not null                       |
+| Column Name    | Data Type | Details                        |
+| -------------- | --------- | ------------------------------ |
+| `id`           | bigint    | not null, primary key          |
+| `favoriter_id` | string    | not null, indexed, foreign key |
+| `listing_id`   | string    | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
-- `owner_id`  references `user`
+- `favoriter_id` references `user`
 - `listing_id` references `listing`
-- index on `[owner_id, listing_id], unique: true`
+- index on `[favoriter_id, listing_id], unique: true`
 - `belongs_to :owner`
 - `belongs_to :listing`
