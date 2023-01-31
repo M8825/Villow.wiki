@@ -7,6 +7,6 @@ Welcome to the Villow wiki!
 
 + [Feature List](feature-list)
 + [Dataase Schema](database-schema)
-+ [Backend Routes](Backend-Routes)
 + [Sample State](Sample-State)
++ [Backend Routes](Backend-Routes)
 + [Frontend Routes and Components](Frontend-Routes-and-Components)
