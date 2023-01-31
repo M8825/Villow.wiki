@@ -1,0 +1,111 @@
+{
+  entities: {
+        users: {
+            1: {
+                id: 1,
+                username: "user1",
+                email: "user1@example.com",
+                password_digest: "hashed_password1",
+                session_token: "session_token1",
+            },
+            2: {
+                id: 2,
+                username: "user2",
+                email: "user2@example.com",
+                password_digest: "hashed_password2",
+                session_token: "session_token2",
+            }
+        },
+        listings: {
+            1: {
+                id: 1,
+                price: 100000,
+                bedrooms: 3,
+                bathrooms: 2,
+                sqft: 1500,
+                address: "123 Main St",
+                listing_type: "House",
+                description: "A beautiful 3 bed 2 bath house",
+                condo: false,
+                air_cond: "Central",
+                parking: "2 car garage",
+                monthlyHOAfee: 200,
+                price_sqft: 66,
+                overview: "Well maintained house",
+                views: 20,
+                owner_id: 1,
+            },
+            2: {
+                id: 2,
+                price: 200000,
+                bedrooms: 4,
+                bathrooms: 2,
+                sqft: 2000,
+                address: "456 Main St",
+                listing_type: "Apartment",
+                description: "A spacious 4 bed 2 bath apartment",
+                condo: true,
+                air_cond: "Window",
+                parking: "Underground",
+                monthlyHOAfee: 100,
+                price_sqft: 100,
+                overview: "Luxury apartment",
+                views: 15,
+                owner_id: 2,
+            },
+            3: {
+                id: 3,
+                price: 300000,
+                bedrooms: 5,
+                bathrooms: 3,
+                sqft: 2500,
+                address: "789 Main St",
+                listing_type: "Condo",
+                description: "A beautiful 5 bed 3 bath condo",
+                condo: true,
+                air_cond: "Central",
+                parking: "Garage",
+                monthlyHOAfee: 150,
+                price_sqft: 120,
+                overview: "Luxury condo",
+                views: 25,
+                owner_id: 1,
+            }
+        },
+        favorites: {
+            1: {
+                id: 1,
+                owner_id: 1,
+                listing_id: 1,
+            },
+            2: {
+                id: 2,
+                owner_id: 1,
+                listing_id: 2,
+            },
+            3: {
+                id: 3,
+                owner_id: 1,
+                listing_id: 2,
+            },
+            4: {
+                id: 4,
+                owner_id: 1,
+                listing_id: 3,
+            }
+        }
+    },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
+    errors: {
+        login: ["Incorrect username/password combination"],
+        listingForm: ["Description can't be blank"],
+    },
+    session: {
+        currentUserId: 213,
+        session_token: "BCrypt_session_token"
+    }
+}
+`
