@@ -23,25 +23,27 @@
 | Column Name       | Data Type | Details                        |
 | ----------------- | --------- | ------------------------------ |
 | `id`              | bigint    | not null, primary key          |
-| `price`           | bigint    | not null                       |
-| `bedrooms`        | bigint    | not null                       |
-| `bathrooms`       | bigint    | not null                       |
-| `sqft`            | bigint    | not null                       |
+| `price`           | integer   | not null                       |
+| `bedrooms`        | integer   | not null                       |
+| `bathrooms`       | integer   | not null                       |
+| `sqft`            | integer   | not null                       |
 | `address`         | string    | not null                       |
 | `listing_type`    | string    | not null                       |
 | `description`     | text      | not null                       |
 | `condo`           | boolean   | not null                       |
 | `air_cond`        | string    | not null                       |
-| `parking`         | string    |                                |
-| `monthly HOA fee` | bigint    | not null                       |
-| `price/sqft`      | bigint    | not null                       |
+| `parking`         | string    | not null                       |
+| `monthly HOA fee` | integer   | not null                       |
+| `price/sqft`      | integer   | not null                       |
 | `overview`        | string    | not null                       |
 | `views`           | integer   | not null                       |
-| `owner_id`        | bigint    | not null, indexed, foreign key |
+| `owner_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 - `owner_id` references `user`
+- `:parking, default: "No Data"`
+- `:air_cond, default: "No Data"`
 - index on `owner_id`
 - `belongs_to :owner`
 
