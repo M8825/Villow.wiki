@@ -1,36 +1,32 @@
-# Backend Routes
+## Organization for Frontend Components:
 
-## HTML
++ `<Root />`
++ `<App />`
 
-+ `GET /` - `StaticPagesController#root`
-
-
-## API Endpoints
-
-### `users`
-
-+ `GET /api/users/:id` - returns the user information for a single user
-+ `POST /api/users` - sign up a user and logs them in
-+ `PATCH /api/users/:id` - allows user to edit their account information (require logged_in)
-
-
-## `session`
-
-+ `GET /api/session` - restore session
-+ `POST /api/session` - log in
-+ `DELETE /api/session` - log out
+## If not logged in:
++ `/`
+    + `SplashPage`
+        + `<Navbar />`
+        + `<SearchBar>` - sing-in is not require to search
+        + `<SignUpPrompt />`
+        + `<Footer /> `
+    > TBD - On Zillow it's seems like when you try to sign up, it doesn't take you to the sign up page. It just pops up a modal.
+    + `<LoginForm />`
+    + `<SignUpForm />`
 
 
-## `listings`
+## If logged in:
++ `/` (exact)
++ `/homes`
+    + `<NavBar />`
+    + `<SearchBar />`
+    + `<GoogleMap />` (map of listings based on location)
+    + `<HomesIndex />` (listings in a grid based on location)
+    + `<Footer />`
++ `/homedetails/:id` - home details popup
+    + `<HomePhotos />`
+    + `<HomeInfo />`
++ `/myvillow/yourhome`
+    + `<NavBar />`
+    + `<HomeInfo />`
 
-+ `GET /api/listings` - returns relevant listing (filtered by data/params)
-+ `GET /api/listings/:id` - returns listing information
-+ `POST /api/listings` - creates a listing
-+ `PATCH /api/listings/:id` - edit a listing
-+ `DELETE /api/listings/:id` - remove a listing
-
-
-## `favorites`
-
-+ `POST /api/favorites` - add listing to favorites
-+ `DELETE /api/favorites/:id` - remove listing from favorites
