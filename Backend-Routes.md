@@ -14,14 +14,14 @@
 + `PATCH /api/users/:id` - allows user to edit their account information (require logged_in)
 
 
-## `session`
+### `session`
 
 + `GET /api/session` - restore session
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
 
-## `listings`
+### `listings`
 
 + `GET /api/listings` - returns relevant listing (filtered by data/params)
 + `GET /api/listings/:id` - returns listing information
@@ -29,7 +29,7 @@
 + `PATCH /api/listings/:id` - edit a listing
 + `DELETE /api/listings/:id` - remove a listing
 
-## `favorites`
+### `favorites`
 
 + `POST /api/favorites` - add listing to favorites
 + `DELETE /api/favorites/:id` - remove listing from favorites
