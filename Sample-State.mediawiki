@@ -7,17 +7,13 @@
             1: {
                 id: 1,
                 username: "user1",
-                email: "user1@example.com",
-                password_digest: "hashed_password1",
-                session_token: "session_token1",
+                email: "user1@example.com"
             },
 
             2: {
                 id: 2,
                 username: "user2",
-                email: "user2@example.com",
-                password_digest: "hashed_password2",
-                session_token: "session_token2",
+                email: "user2@example.com"
             }
         },
 
